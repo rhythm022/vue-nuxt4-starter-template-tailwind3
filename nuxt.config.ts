@@ -21,6 +21,13 @@ export default defineNuxtConfig({
     '@nuxtjs/color-mode',
   ],
 
+  postcss: {
+    plugins: {
+      tailwindcss: {},
+      autoprefixer: {},
+    },
+  },
+
   shadcn: {
     /**
      * Prefix for all the imported component
